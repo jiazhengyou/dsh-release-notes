@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-release-notes
+      name: '@local/dsh-release-notes'
