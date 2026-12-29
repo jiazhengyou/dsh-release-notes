@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "DSH release notes",
-    "description": "Adds a 「Release notes」 page under Settings where you can read every official DeepSeek Harness release and its full notes (for example v0.3.0-rc.5). Open any version to expand its notes, and use the Refresh button to fetch the latest list from GitHub Releases. Opening the page or refreshing requests api.github.com; if the request fails, a bundled snapshot generated 2026-12-25 is shown. The running version is marked as 「Current version」 in the desktop app. Disabling the plugin removes this Settings page."
+    "description": "Adds a 「Release notes」 page under Settings where you can read every official DeepSeek Harness release and its full notes (for example v0.4.0-rc.1). When the desktop app reports an available update, an update notice appears in the bottom-right; choose 「View what's new」 to read that release's notes before updating, then 「Continue to update…」 to open DSH's own update confirmation. Opening the page, refreshing, or showing the notice may request api.github.com; a bundled snapshot generated 2026-12-28 is used if the request fails. Disabling the plugin removes the Settings page and the update notice."
   }
 }

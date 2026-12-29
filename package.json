@@ -1,8 +1,8 @@
 {
   "name": "@local/dsh-release-notes",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "在设置中查看 DeepSeek Harness 历史版本与官方更新日志 / Release-notes viewer for DeepSeek Harness.",
+  "description": "在设置中查看 DeepSeek Harness 历史版本与官方更新日志，有可用更新时可点开查看该版本日志 / Release-notes viewer and update notes prompt for DeepSeek Harness.",
   "license": "MIT",
   "repository": {
     "type": "git",
