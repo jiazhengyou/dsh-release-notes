@@ -4,6 +4,10 @@
 
 **English:** A lightweight DeepSeek Harness plugin that adds a **Release Notes** page to Settings and shows update notes when the desktop app reports an available update. Interface text follows the DSH locale (Chinese / English).
 
+## 截图
+
+![DSH 更新日志设置页：显示全部版本、当前运行版本和最新版本的更新内容](assets/release-notes.png)
+
 ## 功能
 
 - 有可用更新（包括已经下载、等待「安装并重启」的版本）时，右下角会弹出更新提示，显示新版本号和当前版本。
